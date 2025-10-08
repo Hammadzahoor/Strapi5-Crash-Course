@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_blocks_featured_reviews",
+  "info": {
+    "displayName": "Featured Reviews"
+  },
+  "options": {},
+  "attributes": {
+    "reviews": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::review.review"
+    }
+  },
+  "config": {}
+}

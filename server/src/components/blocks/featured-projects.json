@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_blocks_featured_projects",
+  "info": {
+    "displayName": "Featured Projects"
+  },
+  "options": {},
+  "attributes": {
+    "projects": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::project.project"
+    },
+    "cta": {
+      "type": "component",
+      "component": "shared.link",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}
